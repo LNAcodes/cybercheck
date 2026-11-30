@@ -30,7 +30,7 @@ Today I see it more critically. If you hand everything over to an AI, you lose t
 
 It also makes me wonder: Is AI presented as if there was no other way, as if you could only keep up by using it? Is it true that the future of developers lies in mostly reading and checking code, but not writing it anymore? And if you can't write a single line of code anymore, are you really able to understand what is happening? And can you then truly still find bugs and security gaps?
 
-That is why I am rewriting my READMEs now, in my own words.
+These questions are why I am rewriting my READMEs now, in my own words.
 
 ## Tech stack
 
